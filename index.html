@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Privacy Policy – Industrial Calculator by Apptunive IT Solution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <style>
+    /* --------------------------------
+       RESET & VARIABLES (Industrial vibe)
+    -------------------------------- */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #0a0f1a;
+      --text: #eef2ff;
+      --text2: #9aa5c0;
+      --cyan: #00e0ff;
+      --glass: rgba(255, 255, 255, 0.03);
+      --glass-border: rgba(0, 224, 255, 0.12);
+      --card-radius: 1.5rem;
+      --transition: all 0.2s ease;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* animated industrial glow */
+    .glow {
+      position: fixed;
+      top: -200px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(90vw, 700px);
+      height: min(50vh, 400px);
+      background: radial-gradient(ellipse, rgba(0, 224, 255, 0.08), transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.8;
+    }
+
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 5rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* ========== TYPOGRAPHY & SPACING ========== */
+    .pp-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      background: rgba(0, 224, 255, 0.08);
+      border: 1px solid rgba(0, 224, 255, 0.3);
+      padding: 0.3rem 1rem;
+      border-radius: 100px;
+      margin-bottom: 1.2rem;
+      backdrop-filter: blur(2px);
+      font-weight: 500;
+    }
+
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2rem, 6vw, 3rem);
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #ffffff, #80e4ff);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .updated {
+      color: var(--text2);
+      font-size: 0.85rem;
+      margin-bottom: 2.5rem;
+      border-left: 2px solid var(--cyan);
+      padding-left: 0.9rem;
+    }
+
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 2.5rem 0 0.9rem 0;
+      color: var(--text);
+      letter-spacing: -0.3px;
+      display: inline-block;
+      border-bottom: 2px solid rgba(0, 224, 255, 0.4);
+      padding-bottom: 0.2rem;
+    }
+
+    p {
+      color: var(--text2);
+      margin-bottom: 1rem;
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    ul {
+      color: var(--text2);
+      padding-left: 1.5rem;
+      margin: 0.75rem 0 1.2rem 0;
+      list-style-type: none;
+    }
+
+    ul li {
+      margin-bottom: 0.65rem;
+      position: relative;
+      padding-left: 1.25rem;
+    }
+
+    ul li::before {
+      content: "⚙️";
+      position: absolute;
+      left: 0;
+      color: var(--cyan);
+      font-size: 0.85rem;
+      opacity: 0.9;
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s, text-decoration 0.2s;
+      border-bottom: 1px dotted rgba(0, 224, 255, 0.3);
+    }
+
+    a:hover {
+      color: #a0f0ff;
+      border-bottom-color: var(--cyan);
+    }
+
+    /* glass card style */
+    .pp-card {
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--card-radius);
+      padding: 1.5rem;
+      margin: 1.5rem 0 1rem;
+      backdrop-filter: blur(4px);
+      transition: var(--transition);
+    }
+
+    .pp-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* navigation */
+    nav {
+      padding: 1rem 1.5rem;
+      border-bottom: 1px solid var(--glass-border);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: rgba(10, 15, 26, 0.85);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-logo {
+      text-decoration: none;
+      color: var(--text);
+      font-family: 'Syne', sans-serif;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 700;
+      border: none;
+    }
+
+    .nav-logo strong {
+      color: var(--cyan);
+      font-weight: 800;
+    }
+
+    .nav-logo span {
+      font-size: 1.4rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      border-top: 1px solid var(--glass-border);
+      color: var(--text2);
+      font-size: 0.8rem;
+      background: rgba(10, 15, 26, 0.6);
+    }
+
+    /* Responsive */
+    @media (max-width: 680px) {
+      main {
+        padding: 1.5rem 1.2rem 3.5rem;
+      }
+      .pp-card {
+        padding: 1.2rem;
+        margin: 1rem 0;
+      }
+      h2 {
+        font-size: 1.2rem;
+        margin-top: 2rem;
+      }
+      ul {
+        padding-left: 0.5rem;
+      }
+      ul li {
+        padding-left: 1.1rem;
+      }
+      .updated {
+        margin-bottom: 1.8rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        font-size: 0.95rem;
+      }
+      nav {
+        padding: 0.8rem 1rem;
+      }
+      .nav-logo {
+        font-size: 1rem;
+      }
+      .pp-badge {
+        font-size: 0.65rem;
+        padding: 0.2rem 0.9rem;
+      }
+      h1 {
+        font-size: clamp(1.8rem, 7vw, 2.4rem);
+      }
+      .pp-card {
+        padding: 1rem;
+        border-radius: 1rem;
+      }
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    ::selection {
+      background: rgba(0, 224, 255, 0.25);
+      color: white;
+    }
+  </style>
+</head>
+<body>
+<div class="glow"></div>
+<nav>
+  <a href="#" class="nav-logo" aria-label="Home">
+    <span>⚙️</span> Industrial<strong>Calculator</strong>
+  </a>
+</nav>
+<main>
+  <div class="pp-badge">📋 legal & compliance</div>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last Updated: April 2025 &nbsp;·&nbsp; Apptunive IT Solution</p>
+
+  <div class="pp-card">
+    <p>This Privacy Policy describes how <strong>Apptunive IT Solution</strong> ("we", "our", "us") handles your information when you use the <strong>Industrial Calculator</strong> mobile application (the "App"). Your privacy is important to us, and we are committed to transparency regarding data practices for this industrial tool.</p>
+  </div>
+
+  <h2>1. Information We Collect</h2>
+  <p>The Industrial Calculator is designed to perform on‑device calculations for industrial component costing (iron weight, insert cost, labour, grinding, etc.). We collect <strong>no personal data</strong> by default. However, the following limited data may be involved:</p>
+  <ul>
+    <li><strong>Local Inputs Only:</strong> All values you enter (OD, length, slots, rates, turning, grinding, margin) are stored exclusively on your device’s memory and never leave your phone. No cloud sync or external database is used.</li>
+    <li><strong>No Account or Tracking:</strong> The App does not require sign‑up, login, or any form of registration. We do not collect names, emails, device IDs, IP addresses, or location data.</li>
+    <li><strong>Crash Reports & Diagnostics:</strong> To improve stability, we may use anonymized crash reporting (e.g., via Google Play Console). These reports contain no personal information and only technical metadata (stack traces, device model, OS version).</li>
+    <li><strong>Contact Inquiries:</strong> If you email us at <strong>apptuniveitsolution@gmail.com</strong>, we will receive your email address and the contents of your message solely to respond to your query.</li>
+  </ul>
+
+  <h2>2. How We Use Your Information</h2>
+  <ul>
+    <li>To perform real‑time calculations directly on your device – we never transmit your proprietary industrial data.</li>
+    <li>To fix bugs and improve app performance via aggregated, anonymous diagnostic data.</li>
+    <li>To respond to customer support requests and technical feedback.</li>
+    <li>To optionally improve the user experience based on general usage patterns (no personal identification).</li>
+  </ul>
+
+  <h2>3. Local Storage & Security</h2>
+  <p>All calculation fields (OD, length, turning rates, slot rates, iron rate, insert rate, margins, etc.) remain inside the App’s local state. The App uses Android’s internal storage; it does not create external files or databases that could be accessed by other apps unless you manually share screenshots. We do <strong>not</strong> have access to any values you calculate. You can fully erase all data by clearing the App’s cache or uninstalling the Industrial Calculator.</p>
+  <p>We follow reasonable security practices to protect any technical data we might collect (e.g., crash logs), but no system is 100% invulnerable.</p>
+
+  <h2>4. Third‑Party Services & Integrations</h2>
+  <p>Industrial Calculator does not integrate with external analytics SDKs like Firebase Analytics or Facebook. However, the App is distributed via the Google Play Store, and certain store operations (downloads, updates) are governed by <strong>Google’s Privacy Policy</strong>. We do not share any user information with third parties.</p>
+  <ul>
+    <li><strong>Google Play Services:</strong> If you install the App from Google Play, Google may collect installation data, crash reports (aggregated), and version information. Please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s Privacy Policy</a>.</li>
+    <li><strong>No Web APIs / Cloud:</strong> Our App does not call any external APIs, nor does it send your industrial data to any server.</li>
+  </ul>
+
+  <h2>5. Industrial & Financial Data</h2>
+  <p>Industrial Calculator is a tool for estimating component costs (iron, inserts, labour, grinding, margin). All weight and cost calculations are performed locally. We do <strong>not</strong> store, process, or have visibility into your actual business transactions, GST details, customer data, or final quotes. The numbers you enter remain solely under your control.</p>
+
+  <h2>6. Children’s Privacy</h2>
+  <p>The Industrial Calculator is not intended for use by individuals under the age of 13. We do not knowingly collect personal information from children. If we become aware that a child under 13 has provided us with any personal data (for instance, via email), we will delete that information promptly.</p>
+
+  <h2>7. Your Rights & Control</h2>
+  <ul>
+    <li><strong>Local Data Deletion:</strong> Since all inputs are stored locally, you can delete them by clearing app data (Android Settings → Apps → Industrial Calculator → Storage → Clear Data) or uninstalling the application.</li>
+    <li><strong>Opt‑out of Communications:</strong> If you contact us via email, you may request to have your email address removed from any future correspondence.</li>
+    <li><strong>Right to Access / Erasure:</strong> For any information we may indirectly hold (support emails), you can request deletion by writing to apptuniveitsolution@gmail.com.</li>
+  </ul>
+
+  <h2>8. Changes to This Privacy Policy</h2>
+  <p>We may update this policy occasionally to reflect legal requirements or feature changes. The “Last Updated” date at the top of this page will change accordingly. We encourage you to review this page periodically. Continued use of the Industrial Calculator after modifications constitutes acceptance of the revised policy.</p>
+
+  <h2>9. Contact Information</h2>
+  <p>For any questions about this Privacy Policy, your data, or the Industrial Calculator application, please reach out to our development team:</p>
+  <div class="pp-card">
+    <p><strong>Apptunive IT Solution</strong><br/>
+    Email: <a href="mailto:apptuniveitsolution@gmail.com">apptuniveitsolution@gmail.com</a><br/>
+    <span style="font-size:0.85rem; display:inline-block; margin-top:8px;">📍 Gujarat, India</span></p>
+  </div>
+
+  <div style="margin-top: 2rem; font-size: 0.8rem; color: #6b7a8f; border-top: 1px dashed rgba(0,224,255,0.2); padding-top: 1.5rem; text-align: center;">
+    ⚙️ Industrial Calculator respects your privacy: 100% offline, no data collection.
+  </div>
+</main>
+<footer>
+  © 2025 Apptunive IT Solution. All rights reserved. | Industrial Calculator v1.0
+</footer>
+</body>
+</html>
